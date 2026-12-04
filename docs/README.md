@@ -50,3 +50,4 @@
 - [Специфікація вимог](srs.md)
 - [ADR-001](adr/0001-modular-monolith-postgresql.md)
 - [Контракт OpenAPI](api/openapi.yaml)
+- [Зведений розділ 2](2_design.md)
